@@ -134,8 +134,6 @@ Paid sponsors: Rootly and Plakar. Referral partners: Proton (VPN and Pass) and t
 
 Paid independent practice since July 2023; DevOps.Pink brand since March 2025. From June 2016 to June 2023: self-directed hands-on study and volunteer community teaching in Prague and Toronto, the work DevOps.Pink grew out of.
 
-Multi-year platform engineering advisory for a European bank across Kubernetes, CI/CD, Terraform, Vault, and private cloud: release-critical pipeline exposure in a regulated environment with audit-grade change controls.
-
 Specialist degree in Journalism (Master's equivalent, Bologna Process) from Murmansk Humanities University; the combination of journalism rigor and hands-on cloud-native practice is what built DevOps.Pink into the editorial format it operates in today.
 
 ---
