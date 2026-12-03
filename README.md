@@ -12,13 +12,38 @@ Docker Captain · CNCF Ambassador · AWS Community Builder · IBM Champion
 
 ### What I Do
 
-I'm a journalist by training and a Developer Advocate by practice, independent since July 2023. DevOps.Pink, which I launched in March 2025, grew out of seven years of self-directed cloud-native study and volunteer community organizing in Prague and Toronto.
+A launch deserves more than an hour of screen share nobody finishes. Most of my videos run four to seven minutes and each tells a story, with a real demo inside: the commands, the tool, and the caveat that makes the praise credible. Docker, AWS and CNCF have put my work on their own channels.
 
 I'm one of fewer than 250 Docker Captains worldwide and a CNCF Ambassador, with 9 vendor-recognized community titles across Docker, CNCF, AWS, IBM, Platform Engineering, Cypress, GitKraken, Notion, and Coder, earned through contribution, not credentials.
 
 I founded [DevOps.Pink](https://www.youtube.com/@devopspink), a YouTube channel on cloud-native and AI that puts signal over noise. It has more than 65,000 subscribers, 560,000 lifetime views and 160 videos, grown with organic content and YouTube Promote campaigns. When Docker ships something new, I cover it with walkthroughs and demos, from [Docker MCP](https://www.youtube.com/watch?v=YwURFI88sq0) in June 2025 to [Docker Sandbox Kits](https://www.youtube.com/watch?v=H_Pqd4AKm4I) in November 2026.
 
 🛠️ **Featured project:** [Oxy](https://github.com/heyvaldemar/oxy-llm-gateway), an open-source, self-hosted LLM gateway that Vladimir Mikhalev and I co-author and co-maintain: per-project budgets, DLP, a kill switch and an audit row for every request made with a valid key in front of OpenAI, Anthropic, Gemini and local models. My part is the developer experience: in [v1.0.5](https://github.com/heyvaldemar/oxy-llm-gateway/releases/tag/v1.0.5) I authored the dashboard and deployment changes (#32–#35), and in [v1.0.6](https://github.com/heyvaldemar/oxy-llm-gateway/releases/tag/v1.0.6) two more (#39, #40). In [v1.1.2](https://github.com/heyvaldemar/oxy-llm-gateway/releases/tag/v1.1.2)–[v1.1.4](https://github.com/heyvaldemar/oxy-llm-gateway/releases/tag/v1.1.4) I fixed three faults in how Oxy calls the model providers (#52–#54).
+
+---
+
+### How I Make a Launch Video
+
+*A story, a real demo, and what the tool does not do*
+
+- **A game:** [Me vs Cypress](https://www.youtube.com/watch?v=Fx3vo45eo30). Three identical Save buttons, real `cy.getByRole` code, and I lose.
+- **A character:** a pirate captain [running Claude Code, Codex and Copilot on one branch](https://www.youtube.com/watch?v=1kIKHLUsG4Y), with GitKraken Kepler's worktrees and Agent Graph on screen.
+- **A confession:** [the seven deadly sins of AI agents](https://www.youtube.com/watch?v=8Q8MznholaA), each matched to a fix from the AWS Well-Architected Agentic AI Lens.
+- **A therapy session:** engineers who lie about their backups, [made for Plakar](https://www.youtube.com/watch?v=Su8USwG7tWc).
+
+Every technical one also says what the tool does not do. That caveat is what makes the praise credible.
+
+---
+
+### What Clients Say · [Who vouches](https://devops.pink/provenance/)
+
+> I’d been watching Tatiana’s channel for a while before reaching out, especially her Docker videos. For Plakar she came up with a concept the very next day, where engineers come to a therapy session because they lie about their backups. The script needed no changes, and it felt different from what other creators were doing. The whole thing took about three weeks from my first email to the finished video.
+>
+> Victor Coisne, Head of GTM at Plakar (client), on [Stop Lying About Your Backups](https://www.youtube.com/watch?v=Su8USwG7tWc), February 2026. A recommendation on LinkedIn, October 2026.
+
+> Working with Tatiana was easy. We sent her our materials, and she came back with a script, then a video, an article, shorts, and social posts for Rootly’s AI SRE, all on schedule. She explains technical products in a way engineers enjoy watching, and she knows the DevOps audience well. I’d happily work with her again.
+>
+> Sylvain Kalache, Head of Developer Relations at Rootly (client), on [AI Just Joined Your On-Call Rotation](https://www.youtube.com/watch?v=79dXxpiFQtY), May 2026. A recommendation on LinkedIn, October 2026.
 
 ---
 
@@ -56,18 +81,6 @@ I founded [DevOps.Pink](https://www.youtube.com/@devopspink), a YouTube channel 
 - The [AWS Community Builders Spotlight](https://builder.aws.com/content/3MIOjZTPMyTz3E41TD7OxdnQQlL/aws-community-builders-spotlight-november-9th-edition) made my video on the seven deadly sins of AI agents one of its two picks of the week (November 2026).
 - CNCF shared [my video breakdown](https://www.youtube.com/watch?v=ZIByB2RpLrs) of the Q3 2026 State of Cloud Native Development report on [its official LinkedIn page](https://www.linkedin.com/posts/cloud-native-computing-foundation_kubernetes-cloudnative-platformengineering-activity-7531107667663179777-Kb5d) (November 2026).
 - My Docker Captain profile: [docker.com/contributors/tatiana-mikhaleva](https://www.docker.com/contributors/tatiana-mikhaleva/).
-
----
-
-### What Clients Say
-
-> I’d been watching Tatiana’s channel for a while before reaching out, especially her Docker videos. For Plakar she came up with a concept the very next day, where engineers come to a therapy session because they lie about their backups. The script needed no changes, and it felt different from what other creators were doing. The whole thing took about three weeks from my first email to the finished video.
->
-> Victor Coisne, Head of GTM at Plakar (client), on [Stop Lying About Your Backups](https://www.youtube.com/watch?v=Su8USwG7tWc), February 2026. A recommendation on LinkedIn, October 2026.
-
-> Working with Tatiana was easy. We sent her our materials, and she came back with a script, then a video, an article, shorts, and social posts for Rootly’s AI SRE, all on schedule. She explains technical products in a way engineers enjoy watching, and she knows the DevOps audience well. I’d happily work with her again.
->
-> Sylvain Kalache, Head of Developer Relations at Rootly (client), on [AI Just Joined Your On-Call Rotation](https://www.youtube.com/watch?v=79dXxpiFQtY), May 2026. A recommendation on LinkedIn, October 2026.
 
 ---
 
