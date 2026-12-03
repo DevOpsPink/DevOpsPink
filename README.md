@@ -59,6 +59,18 @@ I founded [DevOps.Pink](https://www.youtube.com/@devopspink), a YouTube channel 
 
 ---
 
+### What Clients Say
+
+> I’d been watching Tatiana’s channel for a while before reaching out, especially her Docker videos. For Plakar she came up with a concept the very next day, where engineers come to a therapy session because they lie about their backups. The script needed no changes, and it felt different from what other creators were doing. The whole thing took about three weeks from my first email to the finished video.
+>
+> Victor Coisne, Head of GTM at Plakar (client), on [Stop Lying About Your Backups](https://www.youtube.com/watch?v=Su8USwG7tWc), February 2026. A recommendation on LinkedIn, October 2026.
+
+> Working with Tatiana was easy. We sent her our materials, and she came back with a script, then a video, an article, shorts, and social posts for Rootly’s AI SRE, all on schedule. She explains technical products in a way engineers enjoy watching, and she knows the DevOps audience well. I’d happily work with her again.
+>
+> Sylvain Kalache, Head of Developer Relations at Rootly (client), on [AI Just Joined Your On-Call Rotation](https://www.youtube.com/watch?v=79dXxpiFQtY), May 2026. A recommendation on LinkedIn, October 2026.
+
+---
+
 ### What I Build
 
 *Oxy · Self-hosted LLM gateway*
