@@ -2,7 +2,7 @@
 
 # Tatiana Mikhaleva
 
-**Senior Developer Advocate · Founder of DevOps.Pink**
+**Developer Advocate & Founder, DevOps.Pink**
 
 Docker Captain · CNCF Ambassador · AWS Community Builder · IBM Champion
 
@@ -163,7 +163,7 @@ Rootly and Plakar paid for launch videos. Proton (VPN and Pass) and the Linux Fo
 
 *Independent since July 2023*
 
-I have worked independently, for pay, since July 2023. DevOps.Pink has been the brand since March 2025. The seven years before that, June 2016 to June 2023, were hands-on study and volunteer teaching in Prague and Toronto, the work DevOps.Pink grew out of.
+I have worked independently, for pay, since July 2023, as a Developer Advocate and the founder of DevOps.Pink. From July 2023 to early 2025 I also ran volunteer technical meetups and workshops in Toronto on Docker, Kubernetes and Terraform. DevOps.Pink has been the brand since March 2025. As a Docker Captain I took part in the early beta tests of Docker MCP Toolkit, Model Runner and Sandboxes. The seven years before that, June 2016 to June 2023, were hands-on study and volunteer teaching in Prague and Toronto, the work DevOps.Pink grew out of.
 
 ---
 
