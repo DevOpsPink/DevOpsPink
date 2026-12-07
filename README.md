@@ -14,7 +14,7 @@ I make launch videos engineers finish: four to seven minutes, a story and a real
 
 ### What I Do
 
-I make launch videos for cloud-native and AI tools. I trained as a journalist, so every video starts as a finished script, and every technical one says what the tool does not do.
+I make launch videos for cloud-native and AI tools. I trained as a journalist, so every video starts as a finished script.
 
 I'm one of fewer than 250 Docker Captains worldwide and a CNCF Ambassador, with 9 vendor-recognized community titles.
 
@@ -26,14 +26,12 @@ I founded [DevOps.Pink](https://www.youtube.com/@devopspink), a YouTube channel 
 
 ### How I Make a Launch Video
 
-*A story, a real demo, and what the tool does not do*
+*A story with a real demo inside*
 
 - **A game:** [Me vs Cypress](https://www.youtube.com/watch?v=Fx3vo45eo30). Three identical Save buttons, real `cy.getByRole` code, and I lose.
 - **A character:** a pirate captain [running Claude Code, Codex and Copilot on one branch](https://www.youtube.com/watch?v=1kIKHLUsG4Y), with GitKraken Kepler's worktrees and Agent Graph on screen.
 - **A confession:** [the seven deadly sins of AI agents](https://www.youtube.com/watch?v=8Q8MznholaA), each matched to a fix from the AWS Well-Architected Agentic AI Lens.
 - **A therapy session:** engineers who lie about their backups, [made for Plakar](https://www.youtube.com/watch?v=Su8USwG7tWc).
-
-Every technical one also says what the tool does not do.
 
 ---
 
@@ -47,7 +45,7 @@ Every technical one also says what the tool does not do.
 >
 > **Sylvain Kalache**, Head of Developer Relations · Rootly (client). On [AI Just Joined Your On-Call Rotation](https://www.youtube.com/watch?v=79dXxpiFQtY), May 2026. [A recommendation on LinkedIn](https://www.linkedin.com/in/devopspink/details/recommendations/), October 2026.
 
-Planning a launch? [See how two of them went](https://devops.pink/launch-videos/), or [tell me about yours](https://devops.pink/tatiana-mikhaleva/#contact).
+Planning a launch? [See what you can order and what it costs](https://devops.pink/launch-videos/), or [tell me about yours](https://devops.pink/tatiana-mikhaleva/#contact).
 
 ---
 
