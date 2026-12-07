@@ -14,7 +14,7 @@ I make launch videos engineers finish: four to seven minutes, a story and a real
 
 ### What I Do
 
-A launch deserves more than an hour of screen share nobody finishes. Most of my videos run four to seven minutes and each tells a story, with a real demo inside: the commands, the tool, and the caveat that makes the praise credible. Docker, AWS and CNCF have put my work on their own channels.
+I make launch videos for cloud-native and AI tools. I trained as a journalist, so every video starts as a finished script, and every technical one says what the tool does not do.
 
 I'm one of fewer than 250 Docker Captains worldwide and a CNCF Ambassador, with 9 vendor-recognized community titles.
 
