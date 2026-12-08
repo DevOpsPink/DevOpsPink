@@ -175,7 +175,7 @@ Docker Captain · CNCF Ambassador · AWS Community Builder
 
 *DevOps.Pink: signal over noise in cloud-native & AI.*
 
-Tandem: my partner [Vladimir Mikhalev](https://valdemar.ai), Docker Captain, CNCF Ambassador, IBM Champion.
+Tandem: with [Vladimir Mikhalev](https://valdemar.ai), Docker Captain, CNCF Ambassador, IBM Champion.
 
 [YouTube](https://www.youtube.com/channel/UCACxfwW1C8KQY1c6nU98VVw?sub_confirmation=1) · [GitHub](https://github.com/devopspink) · [LinkedIn](https://www.linkedin.com/in/devopspink/)
 
