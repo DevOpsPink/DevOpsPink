@@ -16,7 +16,7 @@ I make launch videos engineers finish: four to seven minutes, a story and a real
 
 I make launch videos for cloud-native and AI tools. I trained as a journalist, so every video starts as a finished script.
 
-I'm one of fewer than 250 Docker Captains worldwide and a CNCF Ambassador, with 9 vendor-recognized community titles.
+I'm one of fewer than 250 [Docker Captains](https://www.docker.com/community/captains/) worldwide and a CNCF Ambassador, with 9 vendor-recognized community titles.
 
 I founded [DevOps.Pink](https://www.youtube.com/@devopspink), a YouTube channel on cloud-native and AI. It has more than 65,000 subscribers and 160 videos. When Docker ships something new, I cover it with walkthroughs and demos, from [Docker MCP](https://www.youtube.com/watch?v=YwURFI88sq0) in June 2025 to [Docker Sandbox Kits](https://www.youtube.com/watch?v=H_Pqd4AKm4I) in November 2026.
 
@@ -51,7 +51,7 @@ Planning a launch? [See what you can order and what it costs](https://devops.pin
 
 ### Recognition
 
-*Republished by Docker · Featured by GitKraken and Cypress*
+*Republished by Docker · Picked by AWS · Shared by CNCF · Featured by GitKraken and Cypress*
 
 <div align="center">
 
@@ -64,7 +64,6 @@ Planning a launch? [See what you can order and what it costs](https://devops.pin
 - Cypress [interviewed me](https://www.cypress.io/blog/cypress-ambassador-spotlight-tatiana-mikhaleva) for its Ambassador Spotlight (July 2026).
 - The [AWS Community Builders Spotlight](https://builder.aws.com/content/3MIOjZTPMyTz3E41TD7OxdnQQlL/aws-community-builders-spotlight-november-9th-edition) made my video on the seven deadly sins of AI agents one of its two picks of the week (November 2026).
 - CNCF shared [my video breakdown](https://www.youtube.com/watch?v=ZIByB2RpLrs) of the Q3 2026 State of Cloud Native Development report on [its official LinkedIn page](https://www.linkedin.com/posts/cloud-native-computing-foundation_kubernetes-cloudnative-platformengineering-activity-7531107667663179777-Kb5d) (November 2026).
-- My Docker Captain profile: [docker.com/contributors/tatiana-mikhaleva](https://www.docker.com/contributors/tatiana-mikhaleva/).
 
 ---
 
@@ -94,7 +93,7 @@ With Vladimir Mikhalev I co-author and co-maintain [Oxy](https://github.com/heyv
 
 My part is the developer experience: from `git clone` to a first working key with one `docker compose up`, the dashboard where a project owner sees spend and keys, and the documentation. In [v1.0.5](https://github.com/heyvaldemar/oxy-llm-gateway/releases/tag/v1.0.5) I authored the dashboard and deployment changes (#32–#35), including the engine change that records when each API key was last used. In [v1.0.6](https://github.com/heyvaldemar/oxy-llm-gateway/releases/tag/v1.0.6) I made the dashboard's budget alerts card name the Slack, Discord and Zapier webhooks the alerts now reach (#39) and pinned the workshop lab to v1.0.5 (#40).
 
-In [v1.1.2](https://github.com/heyvaldemar/oxy-llm-gateway/releases/tag/v1.1.2), [v1.1.3](https://github.com/heyvaldemar/oxy-llm-gateway/releases/tag/v1.1.3) and [v1.1.4](https://github.com/heyvaldemar/oxy-llm-gateway/releases/tag/v1.1.4) I fixed three faults in how Oxy calls the model providers, each in a signed release. Gemini requests of two organizations in flight together could cross keys; each request now carries its own organization's key (#52). A provider's error status reached the caller as a generic 500 instead of its own (#53). A request the provider could not serve left no audit row and kept its reserved budget, though nothing was overspent; it now gets both its row and its refund (#54). Two of the fixes added proofs to Oxy's suite, now 13 proofs and 22 planted violations.
+In [v1.1.2](https://github.com/heyvaldemar/oxy-llm-gateway/releases/tag/v1.1.2), [v1.1.3](https://github.com/heyvaldemar/oxy-llm-gateway/releases/tag/v1.1.3) and [v1.1.4](https://github.com/heyvaldemar/oxy-llm-gateway/releases/tag/v1.1.4) I fixed three faults in how Oxy calls the model providers, each in a signed release. Gemini requests of two organizations in flight together could cross keys; each request now carries its own organization's key (#52). A provider's error status reached the caller as a generic 500 instead of its own (#53). A request the provider could not serve left no audit row and kept its reserved budget, though nothing was overspent; it now gets both its row and its refund (#54). Two of the fixes added proofs to Oxy's suite: checks that run against the live stack in CI, each shown a planted violation it has to catch. The suite now has 13 proofs and 22 planted violations.
 
 ---
 
@@ -163,7 +162,7 @@ Rootly and Plakar paid for launch videos. Proton (VPN and Pass) and the Linux Fo
 
 *Independent since July 2023*
 
-I have worked independently, for pay, since July 2023, as a Developer Advocate and the founder of DevOps.Pink. From July 2023 to early 2025 I also ran volunteer technical meetups and workshops in Toronto on Docker, Kubernetes and Terraform. DevOps.Pink has been the brand since March 2025. As a Docker Captain I took part in the early beta tests of Docker MCP Toolkit, Model Runner and Sandboxes. The seven years before that, June 2016 to June 2023, were hands-on study and volunteer teaching in Prague and Toronto, the work DevOps.Pink grew out of.
+I have worked independently, for pay, since July 2023, as a Developer Advocate. From July 2023 to early 2025 I also ran volunteer technical meetups and workshops in Toronto on Docker, Kubernetes and Terraform. DevOps.Pink has been the brand since March 2025. As a Docker Captain I took part in the early beta tests of Docker MCP Toolkit, Model Runner and Sandboxes. The seven years before that, June 2016 to June 2023, were hands-on study and volunteer teaching in Prague and Toronto, the work DevOps.Pink grew out of.
 
 ---
 
