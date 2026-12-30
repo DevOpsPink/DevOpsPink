@@ -64,6 +64,7 @@ Planning a launch? [See what you can order and what it costs](https://devops.pin
 - Cypress [interviewed me](https://www.cypress.io/blog/cypress-ambassador-spotlight-tatiana-mikhaleva) for its Ambassador Spotlight (July 2026).
 - The [AWS Community Builders Spotlight](https://builder.aws.com/content/3MIOjZTPMyTz3E41TD7OxdnQQlL/aws-community-builders-spotlight-november-9th-edition) made my video on the seven deadly sins of AI agents one of its two picks of the week (November 2026).
 - CNCF shared [my video breakdown](https://www.youtube.com/watch?v=ZIByB2RpLrs) of the Q3 2026 State of Cloud Native Development report on [its official LinkedIn page](https://www.linkedin.com/posts/cloud-native-computing-foundation_kubernetes-cloudnative-platformengineering-activity-7531107667663179777-Kb5d) (November 2026).
+- Linux Foundation Education opened two of its Cyber Week videos with me, on [30 November](https://www.linkedin.com/posts/the-linux-foundation-training-%26-certification_cybermonday-cyberweek-kubernetes-activity-7533219517322280960-S1-w) and [4 December](https://www.linkedin.com/posts/cyberweek-cncf-kubernetes-ugcPost-7534722032433950720-uqqK/) 2026, and CNCF [reposted the first](https://www.linkedin.com/posts/kubestronaut-cloudnative-cncf-ugcPost-7534401114050412544-vYJ0/). The Linux Foundation is a [referral partner](#paid-work-and-partners) of mine.
 
 ---
 
